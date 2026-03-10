@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Job Application Tracker</title>
+<script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+<body class="bg-gray-100 p-10">
+
+<div class="max-w-5xl mx-auto">
+
+<h1 class="text-3xl font-bold mb-6 text-blue-900">Job Application Tracker</h1>
+
+<div class="grid grid-cols-3 gap-6 mb-10">
+
+<div class="bg-white p-6 rounded shadow">
+<p class="text-gray-500">Total</p>
+<h2 id="total" class="text-3xl font-bold">8</h2>
+</div>
+
+<div class="bg-white p-6 rounded shadow">
+<p class="text-gray-500">Interview</p>
+<h2 id="interviewCount" class="text-3xl text-green-500 font-bold">0</h2>
+</div>
+
+<div class="bg-white p-6 rounded shadow">
+<p class="text-gray-500">Rejected</p>
+<h2 id="rejectedCount" class="text-3xl text-red-500 font-bold">0</h2>
+</div>
+
+</div>
+
+<hr class="mb-8">
+
+<div class="flex justify-between items-center mb-4">
+<h2 class="text-xl font-semibold text-blue-900">Available Jobs</h2>
+<p class="text-gray-500">8 jobs</p>
+</div>
+
+<div class="flex gap-3 mb-6">
+<button class="bg-blue-500 text-white px-4 py-2 rounded">All</button>
+<button class="bg-gray-200 px-4 py-2 rounded">Interview</button>
+<button class="bg-gray-200 px-4 py-2 rounded">Rejected</button>
+</div>
+
+<div class="space-y-6">
+
+<div class="bg-white p-6 rounded shadow flex justify-between">
+<div>
+<h2 class="text-lg font-semibold">Mobile First Corp</h2>
+<p class="text-gray-500">React Native Developer</p>
+<p class="text-gray-400 text-sm mt-2">Remote • Full-time • $130,000 - $175,000</p>
+
+<span id="status1" class="bg-gray-200 text-gray-700 px-3 py-1 rounded text-sm mt-3 inline-block">NOT APPLIED</span>
+
+<p class="text-gray-600 mt-4">
+Build cross-platform mobile applications using React Native. Work on products used by millions of users worldwide.
+</p>
+
+<div class="mt-4 flex gap-3">
+<button onclick="setInterview('status1')" class="border border-green-500 text-green-500 px-4 py-2 rounded">INTERVIEW</button>
+<button onclick="setRejected('status1')" class="border border-red-500 text-red-500 px-4 py-2 rounded">REJECTED</button>
+</div>
+</div>
+<button class="text-gray-400 hover:text-red-500 text-xl">🗑</button>
+</div>
+
+<div class="bg-white p-6 rounded shadow flex justify-between">
+<div>
+<h2 class="text-lg font-semibold">WebFlow Agency</h2>
+<p class="text-gray-500">Web Designer & Developer</p>
+<p class="text-gray-400 text-sm mt-2">Los Angeles, CA Part-time $80,000 - $120,000</p>
+
+<span id="status2" class="bg-gray-200 text-gray-700 px-3 py-1 rounded text-sm mt-3 inline-block">NOT APPLIED</span>
+
+<p class="text-gray-600 mt-4">
+Create stunning web experiences for high-profile clients. Must have portfolio and experience with modern web design trends.
+</p>
+
+<div class="mt-4 flex gap-3">
+<button onclick="setInterview('status2')" class="border border-green-500 text-green-500 px-4 py-2 rounded">INTERVIEW</button>
+<button onclick="setRejected('status2')" class="border border-red-500 text-red-500 px-4 py-2 rounded">REJECTED</button>
+</div>
+</div>
+<button class="text-gray-400 hover:text-red-500 text-xl">🗑</button>
+</div>
+
+<div class="bg-white p-6 rounded shadow flex justify-between">
+<div>
+<h2 class="text-lg font-semibold">DataViz Solutions</h2>
+<p class="text-gray-500">Data Visualization Specialist</p>
+<p class="text-gray-400 text-sm mt-2">Boston • Full-time • $95,000 - $130,000</p>
+
+<span id="status3" class="bg-gray-200 text-gray-700 px-3 py-1 rounded text-sm mt-3 inline-block">NOT APPLIED</span>
+
+<p class="text-gray-600 mt-4">
+Transform complex data into compelling visual stories using D3.js, React, and strong analytical thinking.
+</p>
+
+<div class="mt-4 flex gap-3">
+<button onclick="setInterview('status3')" class="border border-green-500 text-green-500 px-4 py-2 rounded">INTERVIEW</button>
+<button onclick="setRejected('status3')" class="border border-red-500 text-red-500 px-4 py-2 rounded">REJECTED</button>
+</div>
+</div>
+<button class="text-gray-400 hover:text-red-500 text-xl">🗑</button>
+</div>
+
+<div class="bg-white p-6 rounded shadow flex justify-between">
+<div>
+<h2 class="text-lg font-semibold">CloudFirst Inc</h2>
+<p class="text-gray-500">Backend Developer</p>
+<p class="text-gray-400 text-sm mt-2">Seattle • Full-time • $110,000 - $150,000</p>
+
+<span id="status4" class="bg-gray-200 text-gray-700 px-3 py-1 rounded text-sm mt-3 inline-block">NOT APPLIED</span>
+
+<p class="text-gray-600 mt-4">
+Design scalable backend services using Node.js and AWS.Work with modern Devops Practice and cloud infrastructure.
+</p>
+
+<div class="mt-4 flex gap-3">
+<button onclick="setInterview('status4')" class="border border-green-500 text-green-500 px-4 py-2 rounded">INTERVIEW</button>
+<button onclick="setRejected('status4')" class="border border-red-500 text-red-500 px-4 py-2 rounded">REJECTED</button>
+</div>
+</div>
+<button class="text-gray-400 hover:text-red-500 text-xl">🗑</button>
+</div>
+
+<div class="bg-white p-6 rounded shadow flex justify-between">
+<div>
+<h2 class="text-lg font-semibold">Innovation Labs</h2>
+<p class="text-gray-500">UI/UX Engineer</p>
+<p class="text-gray-400 text-sm mt-2">Austin • Full-time • $100,000 - $140,000</p>
+
+<span id="status5" class="bg-gray-200 text-gray-700 px-3 py-1 rounded text-sm mt-3 inline-block">NOT APPLIED</span>
+
+<p class="text-gray-600 mt-4">
+Create beautiful and intuitive user interfaces for innovative products.Strong design skills and frontend development expertise required.
+</p>
+
+<div class="mt-4 flex gap-3">
+<button onclick="setInterview('status5')" class="border border-green-500 text-green-500 px-4 py-2 rounded">INTERVIEW</button>
+<button onclick="setRejected('status5')" class="border border-red-500 text-red-500 px-4 py-2 rounded">REJECTED</button>
+</div>
+</div>
+<button class="text-gray-400 hover:text-red-500 text-xl">🗑</button>
+</div>
+
+<div class="bg-white p-6 rounded shadow flex justify-between">
+<div>
+<h2 class="text-lg font-semibold">MegaCorp Solutions</h2>
+<p class="text-gray-500">JavaScript Developer</p>
+<p class="text-gray-400 text-sm mt-2">New York • Full-time • $120,000 - $160,000</p>
+
+<span id="status6" class="bg-gray-200 text-gray-700 px-3 py-1 rounded text-sm mt-3 inline-block">NOT APPLIED</span>
+
+<p class="text-gray-600 mt-4">
+Build enterprise applications with JavaScript and modern frameworks.We offer competitive compensation, health insurance and professional development.
+</p>
+
+<div class="mt-4 flex gap-3">
+<button onclick="setInterview('status6')" class="border border-green-500 text-green-500 px-4 py-2 rounded">INTERVIEW</button>
+<button onclick="setRejected('status6')" class="border border-red-500 text-red-500 px-4 py-2 rounded">REJECTED</button>
+</div>
+</div>
+<button class="text-gray-400 hover:text-red-500 text-xl">🗑</button>
+</div>
+
+<div class="bg-white p-6 rounded shadow flex justify-between">
+<div>
+<h2 class="text-lg font-semibold">StartupXYZ</h2>
+<p class="text-gray-500">Full Stack Engineer</p>
+<p class="text-gray-400 text-sm mt-2">Remote • Full-time • $120,000 - $170,000</p>
+
+<span id="status7" class="bg-gray-200 text-gray-700 px-3 py-1 rounded text-sm mt-3 inline-block">NOT APPLIED</span>
+
+<p class="text-gray-600 mt-4">
+Join our fast-growing startup and work on our core platform. Experience with Node.js and React required. Great benefits and equity package included
+</p>
+
+<div class="mt-4 flex gap-3">
+<button onclick="setInterview('status7')" class="border border-green-500 text-green-500 px-4 py-2 rounded">INTERVIEW</button>
+<button onclick="setRejected('status7')" class="border border-red-500 text-red-500 px-4 py-2 rounded">REJECTED</button>
+</div>
+</div>
+<button class="text-gray-400 hover:text-red-500 text-xl">🗑</button>
+</div>
+
+<div class="bg-white p-6 rounded shadow flex justify-between">
+<div>
+<h2 class="text-lg font-semibold">TechCorp Industries</h2>
+<p class="text-gray-500">Senior Frontend Developer</p>
+<p class="text-gray-400 text-sm mt-2">San Francisco • Full-time • $130,000 - $175,000</p>
+
+<span id="status8" class="bg-gray-200 text-gray-700 px-3 py-1 rounded text-sm mt-3 inline-block">NOT APPLIED</span>
+
+<p class="text-gray-600 mt-4">
+We are looking for an experienced Frontend Developer to build scalable web applications using React and TypeScript. You will work with a talented team on cutting-edge projects.
+</p>
+
+<div class="mt-4 flex gap-3">
+<button onclick="setInterview('status8')" class="border border-green-500 text-green-500 px-4 py-2 rounded">INTERVIEW</button>
+<button onclick="setRejected('status8')" class="border border-red-500 text-red-500 px-4 py-2 rounded">REJECTED</button>
+</div>
+</div>
+<button class="text-gray-400 hover:text-red-500 text-xl">🗑</button>
+</div>
+
+</div>
+</div>
+
+<script>
+
+let interview = 0
+let rejected = 0
+
+function setInterview(id){
+document.getElementById(id).innerText="INTERVIEW"
+document.getElementById(id).className="bg-green-100 text-green-600 px-3 py-1 rounded text-sm"
+interview++
+document.getElementById("interviewCount").innerText=interview
+}
+
+function setRejected(id){
+document.getElementById(id).innerText="REJECTED"
+document.getElementById(id).className="bg-red-100 text-red-600 px-3 py-1 rounded text-sm"
+rejected++
+document.getElementById("rejectedCount").innerText=rejected
+}
+
+</script>
+
+</body>
+</html>
